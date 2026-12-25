@@ -1,0 +1,240 @@
+{
+ "generatedAt": "2026-12-25 16:29",
+ "date": "2026-12-25",
+ "navDate": "2026-12-24",
+ "dataSource": "远程 data.json",
+ "coverage": "扫交银708只临时/重大公告+重大事项栏目61条",
+ "scannedProducts": 708,
+ "failedProducts": 0,
+ "majorColumnCount": 61,
+ "majorColumnWarn": null,
+ "matchedTotal": 247,
+ "firstRun": true,
+ "newAnnouncements": [
+  {
+   "id": "ece92e89bc0646f5bc13c302cb234091",
+   "title": "关于调整交银理财稳享现金添利（惠享版）27号理财产品D单户持仓上限的公告（2026年12月21日）",
+   "date": "2026-12-21",
+   "source": "临时公告",
+   "code": "5811324077",
+   "name": "现金添利（惠享版）27号理财产品D",
+   "holdDays": 1,
+   "keywords": [
+    "持仓上限"
+   ],
+   "direction": "上限调整（方向待看公告）"
+  }
+ ],
+ "candidatesA": [
+  {
+   "name": "鑫荣日日开20号",
+   "fullName": "交银理财稳享鑫荣日日开20号理财产品",
+   "code": "5811225297",
+   "holdDays": 1,
+   "navDate": "2026-12-24",
+   "today": 7.64,
+   "last3": [
+    22.03,
+    9.56,
+    7.64
+   ],
+   "baseline": 0.72,
+   "ratio": 18.2,
+   "todayRatio": 10.6,
+   "groupName": "鑫荣日日开20号",
+   "variants": 3,
+   "variantCodes": [
+    "5811225297",
+    "5811225298",
+    "5811225299"
+   ]
+  },
+  {
+   "name": "灵动慧利日开83号（7天持有期）新薪宝",
+   "fullName": "交银理财稳享灵动慧利日开83号（7天持有期）新薪宝理财产品",
+   "code": "5811226707",
+   "holdDays": 7,
+   "navDate": "2026-12-24",
+   "today": 1.98,
+   "last3": [
+    12.92,
+    10.92,
+    1.98
+   ],
+   "baseline": 1.99,
+   "ratio": 4.3,
+   "todayRatio": 1.0,
+   "groupName": "灵动慧利日开83号（7天持有期）",
+   "variants": 2,
+   "variantCodes": [
+    "5811226707",
+    "5811226708"
+   ]
+  },
+  {
+   "name": "灵动聚利日开4号（180天持有期）",
+   "fullName": "交银理财灵动聚利日开4号（180天持有期）理财产品",
+   "code": "5811226080",
+   "holdDays": 180,
+   "navDate": "2026-12-23",
+   "today": 4.84,
+   "last3": [
+    0.97,
+    4.84,
+    4.84
+   ],
+   "baseline": 0.58,
+   "ratio": 6.1,
+   "todayRatio": 8.3,
+   "groupName": "灵动聚利日开4号（180天持有期）",
+   "variants": 2,
+   "variantCodes": [
+    "5811226080",
+    "5811226081"
+   ]
+  },
+  {
+   "name": "灵动聚利日开4号（365天持有期）尊享版",
+   "fullName": "交银理财灵动聚利日开4号（365天持有期）尊享版理财产品",
+   "code": "5811226140",
+   "holdDays": 365,
+   "navDate": "2026-12-23",
+   "today": 3.89,
+   "last3": [
+    0.97,
+    5.83,
+    3.89
+   ],
+   "baseline": 0.59,
+   "ratio": 6.1,
+   "todayRatio": 6.6,
+   "groupName": "灵动聚利日开4号（365天持有期）",
+   "variants": 2,
+   "variantCodes": [
+    "5811226140",
+    "5811226090"
+   ]
+  },
+  {
+   "name": "灵动聚利日开21号（90天持有期）",
+   "fullName": "交银理财灵动聚利日开21号（90天持有期）理财产品",
+   "code": "5811226849",
+   "holdDays": 90,
+   "navDate": "2026-12-23",
+   "today": 4.99,
+   "last3": [
+    1.0,
+    5.99,
+    4.99
+   ],
+   "baseline": 0.75,
+   "ratio": 5.3,
+   "todayRatio": 6.7,
+   "groupName": "灵动聚利日开21号（90天持有期）",
+   "variants": 1,
+   "variantCodes": [
+    "5811226849"
+   ]
+  }
+ ],
+ "candidatesB": [
+  {
+   "name": "固收增强日开3号（180天持有期）",
+   "fullName": "交银理财稳享固收增强日开3号（180天持有期）理财产品",
+   "code": "5811221095",
+   "holdDays": 180,
+   "navDate": "2026-12-24",
+   "today": 4.69,
+   "last3": [
+    -5.62,
+    -4.68,
+    4.69
+   ],
+   "baseline": 0.94,
+   "ratio": 5.0,
+   "todayRatio": 5.0,
+   "groupName": "固收增强日开3号（180天持有期）",
+   "variants": 1,
+   "variantCodes": [
+    "5811221095"
+   ]
+  },
+  {
+   "name": "灵动聚利日开99号（99天持有期）",
+   "fullName": "交银理财灵动聚利日开99号（99天持有期）理财产品",
+   "code": "5811226575",
+   "holdDays": 99,
+   "navDate": "2026-12-23",
+   "today": 4.89,
+   "last3": [
+    -1.96,
+    2.94,
+    4.89
+   ],
+   "baseline": 1.03,
+   "ratio": 4.8,
+   "todayRatio": 4.8,
+   "groupName": "灵动聚利日开99号（99天持有期）",
+   "variants": 1,
+   "variantCodes": [
+    "5811226575"
+   ]
+  },
+  {
+   "name": "灵动聚利日开99号99天持有期尊享版",
+   "fullName": "交银理财灵动聚利日开99号99天持有期尊享版理财产品",
+   "code": "5811226576",
+   "holdDays": 99,
+   "navDate": "2026-12-23",
+   "today": 4.89,
+   "last3": [
+    -1.96,
+    2.93,
+    4.89
+   ],
+   "baseline": 1.08,
+   "ratio": 4.5,
+   "todayRatio": 4.5,
+   "groupName": "灵动聚利日开99号99天持有期",
+   "variants": 1,
+   "variantCodes": [
+    "5811226576"
+   ]
+  }
+ ],
+ "trend": {
+  "windowDays": 14,
+  "items": [
+   {
+    "preObs": 20,
+    "postObs": 3,
+    "preAvg": 0.24,
+    "postAvg": 0.2,
+    "latest": 0.19,
+    "latestDate": "2026-12-24",
+    "changePct": -16.7,
+    "sufficient": true,
+    "name": "现金添利（惠享版）27号理财产品D",
+    "code": "5811324077",
+    "holdDays": 1,
+    "annoDate": "2026-12-21",
+    "direction": "上限调整（方向待看公告）",
+    "title": "关于调整交银理财稳享现金添利（惠享版）27号理财产品D单户持仓上限的公告（2026年12月21日）"
+   }
+  ],
+  "stats": {
+   "n": 1,
+   "drop20Pct": 0.0,
+   "medianPct": -16.7,
+   "insufficient": 0
+  }
+ },
+ "push": {
+  "ok": true,
+  "detail": "{\"code\": 200, \"data\": \"9e81536f39864d389d3c1ff35af0032e\", \"msg\": \"执行成功\"}"
+ },
+ "publish": {
+  "ok": null,
+  "url": "https://andylua1.github.io/bocom-nav/quota.json"
+ }
+}
